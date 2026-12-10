@@ -5,6 +5,5 @@
   "first_comment": "Count yours for one hour. Higher or lower than 23?",
   "video": "video.mp4",
   "cover": "cover.jpg",
-  "share_to_feed": true,
-  "publish_at": "2026-12-11T10:00:00-05:00"
+  "share_to_feed": true
 }
