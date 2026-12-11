@@ -2,3 +2,5 @@ NA02_korean_young_skin
 NA03_fan_death
 NA05_sleep_endoscopy
 NA04_iced_coffee_winter
+NA08_vline_jaw
+NA07_postpartum_hotel
