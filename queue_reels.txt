@@ -7,3 +7,6 @@ NA07_postpartum_hotel
 NA09_skin_booster
 NA10_laser_toning
 NA11_lifting_ultrasound
+NA12_skin_clinics
+NA13_double_eyelids
+NA14_early_shots
