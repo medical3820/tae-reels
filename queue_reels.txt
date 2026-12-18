@@ -5,3 +5,5 @@ NA04_iced_coffee_winter
 NA08_vline_jaw
 NA07_postpartum_hotel
 NA09_skin_booster
+NA10_laser_toning
+NA11_lifting_ultrasound
