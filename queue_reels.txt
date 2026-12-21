@@ -10,3 +10,6 @@ NA11_lifting_ultrasound
 NA12_skin_clinics
 NA13_double_eyelids
 NA14_early_shots
+NA15_numbing_cream
+NA16_shots_kick_in
+NA17_sunscreen_after_laser
