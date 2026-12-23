@@ -6,3 +6,4 @@ NA08_vline_jaw  media_id=18661549540043614  comment=ok  2026-12-19T17:20:52Z
 NA07_postpartum_hotel  media_id=18088903118345549  comment=ok  2026-12-20T17:56:20Z
 NA09_skin_booster  media_id=17921755197474733  comment=ok  2026-12-21T21:38:58Z
 NA10_laser_toning  media_id=18195023203414787  comment=ok  2026-12-22T17:15:38Z
+NA11_lifting_ultrasound  media_id=18117966248171335  comment=ok  2026-12-23T16:00:54Z
