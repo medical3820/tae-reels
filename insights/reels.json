@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-21T05:23Z",
+ "collected_at": "2026-12-24T09:13Z",
  "errors": {},
  "reels": [
   {
@@ -85,6 +85,48 @@
    "ig_reels_avg_watch_time": 6460,
    "ig_reels_video_view_total_time": 736441,
    "reels_skip_rate": 56.6
+  },
+  {
+   "folder": "NA09_skin_booster",
+   "media_id": "17921755197474733",
+   "published": "2026-12-21T21:38:58Z",
+   "views": 125,
+   "reach": 107,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6100,
+   "ig_reels_video_view_total_time": 658870,
+   "reels_skip_rate": 53.3
+  },
+  {
+   "folder": "NA10_laser_toning",
+   "media_id": "18195023203414787",
+   "published": "2026-12-22T17:15:38Z",
+   "views": 123,
+   "reach": 110,
+   "likes": 1,
+   "comments": 1,
+   "saved": 1,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 8146,
+   "ig_reels_video_view_total_time": 920519,
+   "reels_skip_rate": 34.8
+  },
+  {
+   "folder": "NA11_lifting_ultrasound",
+   "media_id": "18117966248171335",
+   "published": "2026-12-23T16:00:54Z",
+   "views": 112,
+   "reach": 99,
+   "likes": 2,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 5303,
+   "ig_reels_video_view_total_time": 535633,
+   "reels_skip_rate": 55
   }
  ]
 }
