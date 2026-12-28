@@ -13,6 +13,8 @@ NA13_double_eyelids
 NA14_early_shots
 NA15_numbing_cream
 NA16_shots_kick_in
+NA22_new_year_cat
+NA23_numbing_cats
 NA17_sunscreen_after_laser
 NA18_filler_longevity
 NA19_rf_microneedling
