@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-24T09:13Z",
+ "collected_at": "2026-12-28T01:37Z",
  "errors": {},
  "reels": [
   {
@@ -127,6 +127,76 @@
    "ig_reels_avg_watch_time": 5303,
    "ig_reels_video_view_total_time": 535633,
    "reels_skip_rate": 55
+  },
+  {
+   "folder": "NA20_kmd_vs_md",
+   "media_id": "18134265944301855",
+   "published": "2026-12-24T15:10:13Z",
+   "views": 118,
+   "reach": 110,
+   "likes": 2,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6786,
+   "ig_reels_video_view_total_time": 753354,
+   "reels_skip_rate": 49.1
+  },
+  {
+   "folder": "NA12_skin_clinics",
+   "media_id": "18077188982783392",
+   "published": "2026-12-24T20:39:04Z",
+   "views": 116,
+   "reach": 105,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 5841,
+   "ig_reels_video_view_total_time": 625090,
+   "reels_skip_rate": 54.7
+  },
+  {
+   "folder": "NA13_double_eyelids",
+   "media_id": "18060720863810840",
+   "published": "2026-12-25T20:09:52Z",
+   "views": 129,
+   "reach": 115,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 5270,
+   "ig_reels_video_view_total_time": 611386,
+   "reels_skip_rate": 57.8
+  },
+  {
+   "folder": "NA14_early_shots",
+   "media_id": "18662469193013149",
+   "published": "2026-12-26T17:14:12Z",
+   "views": 139,
+   "reach": 113,
+   "likes": 2,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 9170,
+   "ig_reels_video_view_total_time": 1036267,
+   "reels_skip_rate": 52.2
+  },
+  {
+   "folder": "NA15_numbing_cream",
+   "media_id": "18137515996754108",
+   "published": "2026-12-27T18:03:49Z",
+   "views": 111,
+   "reach": 102,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4356,
+   "ig_reels_video_view_total_time": 448719,
+   "reels_skip_rate": 60.2
   }
  ]
 }
