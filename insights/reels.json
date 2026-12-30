@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-28T08:50Z",
+ "collected_at": "2026-12-30T02:17Z",
  "errors": {},
  "reels": [
   {
@@ -197,6 +197,34 @@
    "ig_reels_avg_watch_time": 4364,
    "ig_reels_video_view_total_time": 453921,
    "reels_skip_rate": 59.6
+  },
+  {
+   "folder": "NA16_shots_kick_in",
+   "media_id": "18438110854145947",
+   "published": "2026-12-28T20:20:59Z",
+   "views": 111,
+   "reach": 103,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 5840,
+   "ig_reels_video_view_total_time": 595776,
+   "reels_skip_rate": 57.8
+  },
+  {
+   "folder": "NA22_new_year_cat",
+   "media_id": "18033363707699084",
+   "published": "2026-12-29T18:19:27Z",
+   "views": 129,
+   "reach": 104,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 3892,
+   "ig_reels_video_view_total_time": 400946,
+   "reels_skip_rate": 61.2
   }
  ]
 }
