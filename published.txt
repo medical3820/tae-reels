@@ -19,3 +19,4 @@ NA24_collagen  media_id=17922100992473749  comment=ok  2026-12-31T20:58:18Z
 NA17_sunscreen_after_laser  media_id=18090469877722471  comment=ok  2027-01-01T01:46:59Z
 NA25_sleep_wrinkles  media_id=18185108020454005  comment=ok  2027-01-01T17:02:20Z
 NA18_filler_longevity  media_id=17871982080678538  comment=ok  2027-01-02T02:57:05Z
+NA19_rf_microneedling  media_id=18142427482739624  comment=ok  2027-01-02T16:40:54Z
