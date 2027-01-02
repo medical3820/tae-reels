@@ -1,32 +1,32 @@
 {
- "collected_at": "2026-12-30T02:17Z",
+ "collected_at": "2027-01-02T08:09Z",
  "profile": {
   "username": "tae.check",
   "followers_count": 0,
   "follows_count": 0,
-  "media_count": 16,
+  "media_count": 21,
   "id": "28799531066388851"
  },
  "account": {
   "최근 14일": {
-   "reach": 1398,
-   "views": 1570,
-   "accounts_engaged": 11,
+   "reach": 1606,
+   "views": 1827,
+   "accounts_engaged": 9,
    "total_interactions": 32,
-   "profile_links_taps": 0,
-   "follows_and_unfollows": null,
-   "saves": 3,
-   "shares": 1
-  },
-  "그 전 14일": {
-   "reach": 315,
-   "views": 357,
-   "accounts_engaged": 4,
-   "total_interactions": 11,
    "profile_links_taps": 0,
    "follows_and_unfollows": null,
    "saves": 1,
    "shares": 0
+  },
+  "그 전 14일": {
+   "reach": 535,
+   "views": 597,
+   "accounts_engaged": 7,
+   "total_interactions": 19,
+   "profile_links_taps": 0,
+   "follows_and_unfollows": null,
+   "saves": 3,
+   "shares": 1
   }
  },
  "follower_daily": [],
@@ -42,6 +42,86 @@
  "online_followers": null,
  "media": [
   {
+   "id": "17871982080678538",
+   "date": "2027-01-02",
+   "kind": "R",
+   "folder": "NA18_filler_longevity",
+   "first_line": "how long does filler really last?",
+   "permalink": "https://www.instagram.com/reel/DhrWuTZzSsT/",
+   "views": 119,
+   "reach": 107,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6576,
+   "reels_skip_rate": 61.7
+  },
+  {
+   "id": "18185108020454005",
+   "date": "2027-01-01",
+   "kind": "R",
+   "folder": "NA25_sleep_wrinkles",
+   "first_line": "does your sleeping position give you wrinkles?",
+   "permalink": "https://www.instagram.com/reel/DhqSpEdJGLD/",
+   "views": 127,
+   "reach": 106,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4422,
+   "reels_skip_rate": 56.6
+  },
+  {
+   "id": "18090469877722471",
+   "date": "2027-01-01",
+   "kind": "R",
+   "folder": "NA17_sunscreen_after_laser",
+   "first_line": "when can you wear sunscreen after a laser?",
+   "permalink": "https://www.instagram.com/reel/Dhop5H-h4jv/",
+   "views": 113,
+   "reach": 106,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6211,
+   "reels_skip_rate": 41.7
+  },
+  {
+   "id": "17922100992473749",
+   "date": "2026-12-31",
+   "kind": "R",
+   "folder": "NA24_collagen",
+   "first_line": "does drinking collagen actually do anything for your skin?",
+   "permalink": "https://www.instagram.com/reel/DhoI3WcPWJQ/",
+   "views": 11,
+   "reach": 10,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4398,
+   "reels_skip_rate": 45.5
+  },
+  {
+   "id": "18359325949254499",
+   "date": "2026-12-30",
+   "kind": "R",
+   "folder": "NA23_numbing_cats",
+   "first_line": "why do korean skin clinics make you wait 30 minutes with cream on your",
+   "permalink": "https://www.instagram.com/reel/DhlTrXTBcAO/",
+   "views": 125,
+   "reach": 105,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4541,
+   "reels_skip_rate": 61.9
+  },
+  {
    "id": "18033363707699084",
    "date": "2026-12-29",
    "kind": "R",
@@ -54,7 +134,7 @@
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 3892,
+   "ig_reels_avg_watch_time": 4018,
    "reels_skip_rate": 61.2
   },
   {
@@ -64,14 +144,14 @@
    "folder": "NA16_shots_kick_in",
    "first_line": "how long do wrinkle injections take to work?",
    "permalink": "https://www.instagram.com/reel/DhgWMlruZCw/",
-   "views": 111,
-   "reach": 103,
+   "views": 112,
+   "reach": 104,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5840,
-   "reels_skip_rate": 57.8
+   "ig_reels_avg_watch_time": 5856,
+   "reels_skip_rate": 57.3
   },
   {
    "id": "18137515996754108",
@@ -112,14 +192,14 @@
    "folder": "NA13_double_eyelids",
    "first_line": "why is double eyelid surgery so common in korea?",
    "permalink": "https://www.instagram.com/reel/DhYmi52sTs2/",
-   "views": 129,
-   "reach": 115,
+   "views": 130,
+   "reach": 116,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5270,
-   "reels_skip_rate": 57.8
+   "ig_reels_avg_watch_time": 5356,
+   "reels_skip_rate": 57.3
   },
   {
    "id": "18077188982783392",
@@ -128,14 +208,14 @@
    "folder": "NA12_skin_clinics",
    "first_line": "why are there so many skin clinics in korea?",
    "permalink": "https://www.instagram.com/reel/DhWFFhAygRK/",
-   "views": 116,
-   "reach": 105,
+   "views": 117,
+   "reach": 106,
    "likes": 1,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5841,
-   "reels_skip_rate": 54.7
+   "ig_reels_avg_watch_time": 5799,
+   "reels_skip_rate": 55.1
   },
   {
    "id": "18134265944301855",
@@ -144,14 +224,14 @@
    "folder": "NA20_kmd_vs_md",
    "first_line": "korean medicine doctor vs a regular doctor, what's the difference?",
    "permalink": "https://www.instagram.com/reel/DhVfdXfKZK3/",
-   "views": 118,
-   "reach": 110,
+   "views": 120,
+   "reach": 111,
    "likes": 2,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6786,
-   "reels_skip_rate": 49.1
+   "ig_reels_avg_watch_time": 6984,
+   "reels_skip_rate": 48.6
   },
   {
    "id": "18117966248171335",

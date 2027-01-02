@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-30T02:17Z",
+ "collected_at": "2027-01-02T08:08Z",
  "errors": {},
  "reels": [
   {
@@ -132,43 +132,43 @@
    "folder": "NA20_kmd_vs_md",
    "media_id": "18134265944301855",
    "published": "2026-12-24T15:10:13Z",
-   "views": 118,
-   "reach": 110,
+   "views": 120,
+   "reach": 111,
    "likes": 2,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 6786,
-   "ig_reels_video_view_total_time": 753354,
-   "reels_skip_rate": 49.1
+   "ig_reels_avg_watch_time": 6984,
+   "ig_reels_video_view_total_time": 782222,
+   "reels_skip_rate": 48.6
   },
   {
    "folder": "NA12_skin_clinics",
    "media_id": "18077188982783392",
    "published": "2026-12-24T20:39:04Z",
-   "views": 116,
-   "reach": 105,
+   "views": 117,
+   "reach": 106,
    "likes": 1,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5841,
-   "ig_reels_video_view_total_time": 625090,
-   "reels_skip_rate": 54.7
+   "ig_reels_avg_watch_time": 5799,
+   "ig_reels_video_view_total_time": 626385,
+   "reels_skip_rate": 55.1
   },
   {
    "folder": "NA13_double_eyelids",
    "media_id": "18060720863810840",
    "published": "2026-12-25T20:09:52Z",
-   "views": 129,
-   "reach": 115,
+   "views": 130,
+   "reach": 116,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5270,
-   "ig_reels_video_view_total_time": 611386,
-   "reels_skip_rate": 57.8
+   "ig_reels_avg_watch_time": 5356,
+   "ig_reels_video_view_total_time": 626725,
+   "reels_skip_rate": 57.3
   },
   {
    "folder": "NA14_early_shots",
@@ -202,15 +202,15 @@
    "folder": "NA16_shots_kick_in",
    "media_id": "18438110854145947",
    "published": "2026-12-28T20:20:59Z",
-   "views": 111,
-   "reach": 103,
+   "views": 112,
+   "reach": 104,
    "likes": 0,
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 5840,
-   "ig_reels_video_view_total_time": 595776,
-   "reels_skip_rate": 57.8
+   "ig_reels_avg_watch_time": 5856,
+   "ig_reels_video_view_total_time": 603193,
+   "reels_skip_rate": 57.3
   },
   {
    "folder": "NA22_new_year_cat",
@@ -222,9 +222,79 @@
    "comments": 1,
    "saved": 0,
    "shares": 0,
-   "ig_reels_avg_watch_time": 3892,
-   "ig_reels_video_view_total_time": 400946,
+   "ig_reels_avg_watch_time": 4018,
+   "ig_reels_video_view_total_time": 425925,
    "reels_skip_rate": 61.2
+  },
+  {
+   "folder": "NA23_numbing_cats",
+   "media_id": "18359325949254499",
+   "published": "2026-12-30T18:34:59Z",
+   "views": 125,
+   "reach": 105,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4541,
+   "ig_reels_video_view_total_time": 481383,
+   "reels_skip_rate": 61.9
+  },
+  {
+   "folder": "NA24_collagen",
+   "media_id": "17922100992473749",
+   "published": "2026-12-31T20:58:18Z",
+   "views": 11,
+   "reach": 10,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4398,
+   "ig_reels_video_view_total_time": 48384,
+   "reels_skip_rate": 45.5
+  },
+  {
+   "folder": "NA17_sunscreen_after_laser",
+   "media_id": "18090469877722471",
+   "published": "2027-01-01T01:46:59Z",
+   "views": 113,
+   "reach": 106,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6211,
+   "ig_reels_video_view_total_time": 670799,
+   "reels_skip_rate": 41.7
+  },
+  {
+   "folder": "NA25_sleep_wrinkles",
+   "media_id": "18185108020454005",
+   "published": "2027-01-01T17:02:20Z",
+   "views": 127,
+   "reach": 106,
+   "likes": 0,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 4422,
+   "ig_reels_video_view_total_time": 468806,
+   "reels_skip_rate": 56.6
+  },
+  {
+   "folder": "NA18_filler_longevity",
+   "media_id": "17871982080678538",
+   "published": "2027-01-02T02:57:05Z",
+   "views": 119,
+   "reach": 107,
+   "likes": 1,
+   "comments": 1,
+   "saved": 0,
+   "shares": 0,
+   "ig_reels_avg_watch_time": 6576,
+   "ig_reels_video_view_total_time": 703678,
+   "reels_skip_rate": 61.7
   }
  ]
 }
